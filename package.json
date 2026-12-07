@@ -1,6 +1,6 @@
 {
   "name": "todo-vanilla",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "Мой личный проект \"To-Do List\" (с англ. \"Список дел\") на чистом JavaScript. Сайт полностью адаптивный и с различными анимациями.",
   "homepage": "https://github.com/ordetal/todo-vanilla#readme",
   "bugs": {
@@ -14,7 +14,10 @@
   "author": "ordetal",
   "type": "module",
   "scripts": {
-    "sass-watch": "sass --watch ."
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "sass-watch": "sass . --watch"
   },
   "keywords": [
     "todo-list",
@@ -23,6 +26,7 @@
     "sass"
   ],
   "devDependencies": {
-    "sass": "^1.104.1"
+    "sass": "^1.108.2",
+    "vite": "^8.4.0"
   }
 }

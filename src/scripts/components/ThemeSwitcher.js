@@ -1,5 +1,5 @@
-import { LOCAL_STORAGE_KEYS, GLOBAL_CLASSES } from "../constants/constants.js";
-import { storage, rootElements } from "../utils/index.js";
+import { LOCAL_STORAGE_KEYS, GLOBAL_CLASSES } from "@scripts/constants/constants.js";
+import { storage, rootElements } from "@scripts/utils/index.js";
 
 class ThemeSwitcher {
   selectors = {

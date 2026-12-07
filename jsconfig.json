@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@scripts/*": ["./src/scipts/*"],
+      "@styles/*": ["./src/assets/styles/*"],
+      "@fonts/*": ["./src/assets/fonts/*"]
+    }
+  }
+}

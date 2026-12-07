@@ -1,5 +1,5 @@
-import { TODO_CONSTANTS, GLOBAL_CLASSES, GLOBAL_SELECTORS } from "../constants/constants.js";
-import { taskStorage, rootElements, todoElements, autoDismissClass, showToast } from "../utils/index.js";
+import { TODO_CONSTANTS, GLOBAL_CLASSES, GLOBAL_SELECTORS } from "@scripts/constants/constants.js";
+import { taskStorage, rootElements, todoElements, autoDismissClass, showToast } from "@scripts/utils/index.js";
 
 class Todo {
   selectors = {

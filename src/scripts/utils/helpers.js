@@ -1,4 +1,4 @@
-import { CUSTOM_EVENTS, GLOBAL_SELECTORS } from "../constants/constants.js";
+import { CUSTOM_EVENTS, GLOBAL_SELECTORS } from "@scripts/constants/constants.js";
 import { rootElements } from "./elements.js";
 import { taskStorage } from "./storage.js";
 

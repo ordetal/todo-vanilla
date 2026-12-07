@@ -1,5 +1,5 @@
-import { CUSTOM_EVENTS, GLOBAL_CLASSES } from "../constants/constants.js";
-import { rootElements } from "../utils/index.js";
+import { CUSTOM_EVENTS, GLOBAL_CLASSES } from "@scripts/constants/constants.js";
+import { rootElements } from "@scripts/utils/index.js";
 
 class Toast {
   toastTimerId;

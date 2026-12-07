@@ -1,4 +1,4 @@
-import { GLOBAL_CLASSES, GLOBAL_SELECTORS } from "../constants/constants.js";
+import { GLOBAL_CLASSES, GLOBAL_SELECTORS } from "@scripts/constants/constants.js";
 import {
   rootElements,
   todoElements,
@@ -10,7 +10,7 @@ import {
   getTaskIndex,
   getTaskElementFromPoint,
   showToast,
-} from "../utils/index.js";
+} from "@scripts/utils/index.js";
 
 class DragAndDrop {
   selectors = {

@@ -1,4 +1,4 @@
-import { LOCAL_STORAGE_KEYS } from "../constants/constants.js";
+import { LOCAL_STORAGE_KEYS } from "@scripts/constants/constants.js";
 
 const storage = {
   save(key, value, isJson = false) {
