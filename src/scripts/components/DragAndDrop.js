@@ -80,11 +80,11 @@ class DragAndDrop {
   }
 
   bindEvents() {
-    this.tasksListElement.addEventListener("dragstart", (event) => event.preventDefault());
+    this.tasksListElement.addEventListener("dragstart", event => event.preventDefault());
     this.tasksListElement.addEventListener("pointerdown", this.handleDragStart);
   }
 
-  handleDragStart = (event) => {
+  handleDragStart = event => {
     event.preventDefault();
 
     if (!event.isPrimary) return;
@@ -154,7 +154,7 @@ class DragAndDrop {
     window.addEventListener("resize", this.handleDragCancel);
   };
 
-  handlePointerMove = (event) => {
+  handlePointerMove = event => {
     if (event.buttons !== 1) {
       this.handleDragCancel();
       return;
@@ -241,7 +241,7 @@ class DragAndDrop {
     this.restoreDefaults();
   };
 
-  autoScroll = (timeStamp) => {
+  autoScroll = timeStamp => {
     if (!this.dragState.isDragging) return;
 
     this.updateHoverTaskElement(timeStamp);

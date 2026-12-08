@@ -11,14 +11,12 @@
 
   &__select {
     cursor: pointer;
-
     height: rem(35);
     padding-inline: var(--space-xs);
     font-size: var(--text-xs);
-
     border: 1px solid var(--color-border);
     border-radius: var(--border-radius-sm);
-    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.16);
+    box-shadow: 0 1px 4px rgb(0 0 0 / 16%);
     background-color: var(--color-bg);
     color: var(--color-text-dark);
 
@@ -35,11 +33,11 @@
     font-weight: var(--weight-medium);
     font-size: clamp(var(--text-sm), 8cqi, var(--text-md));
     text-transform: capitalize;
-
     transition: color var(--duration-xs) ease-out;
 
     &.is-warning {
       @include shake(var(--duration-lg), ease-in);
+
       color: var(--color-delete);
     }
   }
@@ -49,7 +47,6 @@
     grid-template-columns: repeat(1, 1fr);
     row-gap: var(--space-sm);
     padding-block: var(--space-lg);
-
     container-type: inline-size;
     user-select: none;
   }
@@ -59,19 +56,15 @@
     align-items: center;
     justify-content: space-between;
     column-gap: var(--space-sm);
-
     width: 100cqw;
-
     min-height: rem(55);
     max-height: rem(150);
-
     padding: var(--space-xs);
-
     user-select: none;
     border: 2px solid var(--color-border);
     border-radius: var(--border-radius-md);
-
-    transition: background-color var(--duration-xs) ease-out,
+    transition:
+      background-color var(--duration-xs) ease-out,
       color var(--duration-xs) ease-out;
 
     &.is-completed {
@@ -81,8 +74,7 @@
 
     &.is-dragging {
       cursor: grabbing;
-      box-shadow: 0 20px 25px -10px rgba(0, 0, 0, 0.2);
-
+      box-shadow: 0 20px 25px -10px rgb(0 0 0 / 20%);
       pointer-events: none;
       z-index: 1000;
 
@@ -92,7 +84,7 @@
     }
 
     &.is-clone {
-      opacity: .5;
+      opacity: 0.5;
       outline: 3px dashed var(--color-border);
       border-color: transparent;
     }
@@ -104,16 +96,14 @@
     &.is-hovered {
       transform: scale(1.01);
       transition: transform var(--duration-xs) ease-in-out;
-
       background-color: var(--color-bg-hover);
-      box-shadow: 0 20px 25px -10px rgba(0, 0, 0, 0.2);
+      box-shadow: 0 20px 25px -10px rgb(0 0 0 / 20%);
       color: var(--color-text);
     }
   }
 
   &__complete {
     -webkit-tap-highlight-color: transparent;
-
     display: flex;
     align-items: center;
     cursor: pointer;
@@ -137,19 +127,17 @@
 
   &__checkmark {
     -webkit-tap-highlight-color: transparent;
-
     display: flex;
     flex-shrink: 0;
     margin-inline: var(--space-xs) var(--space-md);
-
     width: rem(28);
     height: rem(28);
-
     border: 2px solid var(--color-border);
     border-radius: var(--border-radius-circle);
 
     @include hover {
-      transition: box-shadow var(--duration-xs) ease-in,
+      transition:
+        box-shadow var(--duration-xs) ease-in,
         border-color var(--duration-xs) ease-in;
       box-shadow: 0 0 7px var(--color-success);
       border-color: transparent;
@@ -158,9 +146,7 @@
     &-svg {
       width: rem(24);
       height: rem(24);
-
       color: var(--color-success);
-
       transform: scale(0);
       transition: var(--duration-xs) ease-in;
     }
@@ -168,7 +154,6 @@
 
   &__text {
     flex-grow: 1;
-
     font-size: rem(16);
     overflow-wrap: anywhere;
 
@@ -183,13 +168,10 @@
 
   &__draggable {
     cursor: grab;
-
     width: rem(42);
     height: rem(42);
-
     touch-action: none;
     user-select: none;
-
     color: var(--color-grey);
 
     @include hover {
@@ -202,7 +184,6 @@
   &__delete {
     display: flex;
     cursor: pointer;
-
     background-color: transparent;
     padding: var(--space-0);
   }
@@ -234,7 +215,6 @@
     text-align: center;
     font-weight: var(--weight-medium);
     font-size: rem(24);
-
     padding-block: var(--space-md);
     color: var(--color-text);
   }

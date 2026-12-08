@@ -1,7 +1,7 @@
 @use "functions" as *;
 
 :root {
-  --color-white: #ffffff;
+  --color-white: #fff;
   --color-white-dark: #f6f6f6;
   --color-grey-light: #e8e8e8;
   --color-grey: #b6b6b6;
@@ -14,52 +14,39 @@
   --color-red-dark: #6a0002;
   --color-blue: #1eaaff;
   --color-blue-dark: #0092ed;
-  --color-green: #5FCFAA;
-  --color-green-dark: #28A167;
-
+  --color-green: #5fcfaa;
+  --color-green-dark: #28a167;
   --color-text-light: var(--color-white);
   --color-text: var(--color-grey);
   --color-text-dark: var(--color-black);
-
   --color-bg: var(--color-white);
   --color-bg-alt: var(--color-white-dark);
   --color-bg-hover: var(--color-white-dark);
-
   --color-border: var(--color-grey);
   --color-input: var(--color-grey-light);
-
   --color-success: var(--color-green-dark);
-
   --color-primary: var(--color-blue);
   --color-primary-dark: var(--color-blue-dark);
-
   --color-warning: var(--color-red);
   --color-delete: var(--color-red);
   --color-delete-bg: var(--color-red-light);
-
   --space-lg: 18px;
   --space-md: 12px;
   --space-sm: 8px;
   --space-xs: 4px;
   --space-0: 0;
-
   --text-lg: #{rem(42)};
   --text-md: #{rem(32)};
   --text-sm: #{rem(24)};
   --text-xs: #{rem(16)};
-
   --weight-medium: 500;
-
   --border-radius-circle: 50%;
-
   --border-radius-md: #{rem(16)};
   --border-radius-sm: #{rem(6)};
   --border-radius-xs: #{rem(1)};
-
-  --duration-lg: .6s;
-  --duration-md: .4s;
-  --duration-sm: .3s;
-  --duration-xs: .2s;
-
+  --duration-lg: 0.6s;
+  --duration-md: 0.4s;
+  --duration-sm: 0.3s;
+  --duration-xs: 0.2s;
   --font-family-base: "Rubik";
 }

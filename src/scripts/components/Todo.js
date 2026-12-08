@@ -64,7 +64,7 @@ class Todo {
   bindEvents() {
     this.taskFormInputElement.addEventListener("input", this.handleClearWarning);
     this.taskFormBtnAddElement.addEventListener("click", this.handleAddTask);
-    this.taskFormBtnAddElement.addEventListener("pointerdown", (event) => event.preventDefault());
+    this.taskFormBtnAddElement.addEventListener("pointerdown", event => event.preventDefault());
 
     this.taskFormBtnDeleteAllElement.addEventListener("click", this.handleClearTasks);
 
@@ -77,7 +77,7 @@ class Todo {
     this.taskFormInputStop?.();
   };
 
-  handleAddTask = (event) => {
+  handleAddTask = event => {
     event.preventDefault();
 
     if (this.isTaskListFull) {
@@ -146,7 +146,7 @@ class Todo {
     this.toggleTasksMessageVisibility();
   };
 
-  handleActionOnTask = (event) => {
+  handleActionOnTask = event => {
     const taskElement = event.target.closest(GLOBAL_SELECTORS.TASK_ITEM);
     const taskCompleteElement = event.target.closest(this.selectors.taskComplete);
     const taskBtnDeleteElement = event.target.closest(this.selectors.taskBtnDelete);
@@ -160,9 +160,7 @@ class Todo {
       }
     } else if (taskBtnDeleteElement) {
       taskElement.remove();
-      const newTaskList = taskStorage.taskListFromStorage.filter(
-        (item) => item.id !== taskElement.dataset.jsTaskItemId,
-      );
+      const newTaskList = taskStorage.taskListFromStorage.filter(item => item.id !== taskElement.dataset.jsTaskItemId);
 
       taskStorage.saveTaskList(newTaskList);
       this.updateTodoList();
@@ -172,7 +170,7 @@ class Todo {
   renderTaskList(taskList) {
     const fragment = new DocumentFragment();
 
-    taskList.forEach((task) => {
+    taskList.forEach(task => {
       const { id, text, isCompleted } = task;
       fragment.append(this.getTaskTemplate(id, text, isCompleted));
     });
@@ -182,7 +180,7 @@ class Todo {
 
   toggleTaskCompletedToStorage(id) {
     const taskListStorage = taskStorage.taskListFromStorage;
-    const taskFromStorage = taskListStorage.find((task) => task.id === id);
+    const taskFromStorage = taskListStorage.find(task => task.id === id);
 
     taskFromStorage.isCompleted = !taskFromStorage.isCompleted;
     taskStorage.saveTaskList(taskListStorage);

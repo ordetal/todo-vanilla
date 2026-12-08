@@ -1,4 +1,4 @@
-$default-duration: .2s;
+$default-duration: 0.2s;
 $default-timing: ease;
 $default-delay: 0s;
 $default-iteration: 1;
@@ -10,8 +10,8 @@ $default-fill: none;
   $timing-function: $default-timing,
   $delay: $default-delay,
   $iteration-count: $default-iteration,
-  $fill-mode: $default-fill) {
-
+  $fill-mode: $default-fill
+) {
   animation: $name $duration $timing-function $delay $iteration-count $fill-mode;
 }
 
@@ -43,6 +43,7 @@ $default-fill: none;
   from {
     opacity: 0;
   }
+
   to {
     opacity: 1;
   }
@@ -52,6 +53,7 @@ $default-fill: none;
   from {
     opacity: 1;
   }
+
   to {
     opacity: 0;
   }
@@ -62,9 +64,11 @@ $default-fill: none;
     opacity: 0;
     transform: scale(0.8);
   }
+
   70% {
     transform: scale(1.05);
   }
+
   100% {
     opacity: 1;
     transform: scale(1);
@@ -72,16 +76,24 @@ $default-fill: none;
 }
 
 @keyframes shake {
-  10%, 90% {
+  10%,
+  90% {
     transform: translateX(-0.5px);
   }
-  20%, 80% {
+
+  20%,
+  80% {
     transform: translateX(1px);
   }
-  30%, 50%, 70% {
+
+  30%,
+  50%,
+  70% {
     transform: translateX(-2px);
   }
-  40%, 60% {
+
+  40%,
+  60% {
     transform: translateX(2px);
   }
 }
@@ -90,6 +102,7 @@ $default-fill: none;
   from {
     transform: rotate(0deg);
   }
+
   to {
     transform: rotate(-90deg);
   }
@@ -99,6 +112,7 @@ $default-fill: none;
   from {
     transform: rotate(0deg);
   }
+
   to {
     transform: rotate(90deg);
   }

@@ -1,4 +1,4 @@
-import "@styles/style.scss"
+import "@styles/style.scss";
 import { Todo, DragAndDrop, ThemeSwitcher, Toast } from "./components/index.js";
 
 new Todo();

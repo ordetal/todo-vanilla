@@ -52,7 +52,7 @@ class Toast {
     window.visualViewport.addEventListener("resize", this.handleToastPosition);
   }
 
-  handleShowToast = (event) => {
+  handleShowToast = event => {
     const { text, isInfo = true, ms = 2000, handleRemove = null } = event.detail;
 
     if (!this.toastCurrElement) {

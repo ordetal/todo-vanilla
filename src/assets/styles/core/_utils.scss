@@ -2,6 +2,7 @@
 
 .wrapper {
   @include flex-center;
+
   min-height: 100vh;
   padding: var(--space-md);
 }

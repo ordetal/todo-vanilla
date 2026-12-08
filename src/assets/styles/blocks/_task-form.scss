@@ -14,15 +14,12 @@
   &__input {
     width: 70%;
     min-height: rem(32);
-
     container-type: inline-size;
     color: var(--color-text-dark);
     background-color: var(--color-bg);
-
     outline: none;
     border: 1px solid transparent;
     border-bottom-color: var(--color-border);
-
     transition: border var(--duration-xs) ease-out;
 
     &:focus {
@@ -35,7 +32,7 @@
 
     &::placeholder {
       color: var(--color-text-dark);
-      opacity: .5;
+      opacity: 0.5;
     }
 
     &.is-warning {
@@ -50,12 +47,11 @@
 
   &__add {
     @include flex-center;
-    cursor: pointer;
 
+    cursor: pointer;
     min-width: rem(36);
     min-height: rem(32);
     padding: var(--space-0);
-
     border-radius: var(--border-radius-xs);
     background-color: var(--color-primary);
 
@@ -80,16 +76,13 @@
     align-items: flex-end;
     cursor: pointer;
     user-select: none;
-
     font-weight: var(--weight-medium);
     font-size: clamp(var(--text-sm), 6.5cqi, var(--text-lg));
     text-transform: capitalize;
     white-space: nowrap;
-
     background-color: transparent;
     color: var(--color-text-dark);
     opacity: 0.2;
-
     width: max-content;
     padding: var(--space-0);
 

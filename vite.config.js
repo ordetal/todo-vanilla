@@ -8,5 +8,5 @@ export default defineConfig({
       "@styles": path.resolve(import.meta.dirname, "src/assets/styles"),
       "@fonts": path.resolve(import.meta.dirname, "src/assets/fonts"),
     },
-  }
+  },
 });
