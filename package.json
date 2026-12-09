@@ -3,6 +3,7 @@
   "version": "2.0.0",
   "description": "Мой личный проект \"To-Do List\" (с англ. \"Список дел\") на чистом JavaScript. Сайт полностью адаптивный и с различными анимациями.",
   "homepage": "https://github.com/ordetal/todo-vanilla#readme",
+  "private": true,
   "bugs": {
     "url": "https://github.com/ordetal/todo-vanilla/issues"
   },
@@ -30,7 +31,8 @@
     "todo-list",
     "vanilla-javascript",
     "drag-and-drop",
-    "sass"
+    "sass",
+    "vite"
   ],
   "devDependencies": {
     "@eslint/js": "^10.0.1",

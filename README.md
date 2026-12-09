@@ -1,74 +1,75 @@
-# 📝 Сайт "To-Do List"
+# 📝 Сайт «To-Do List»
 
-Мой личный проект **"To-Do List"** (с _англ._ "Список дел") на чистом JavaScript.
-Сайт полностью адаптивный и с различными анимациями.
+Мой личный проект **«To-Do List»** (с _англ._ «Список дел») на Vanilla JavaScript.
+Приложение полностью адаптивно и включает в себя различные анимации.
 
 Сайт доступен по [ссылке](https://todo-ordetal.vercel.app) на Vercel.
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow?style=flat-square&logo=JavaScript)
-![HTML](https://img.shields.io/badge/HTML-5-red?style=flat-square&logo=HTML5)
-![SCSS](https://img.shields.io/badge/scss-pink?style=flat-square&logo=Sass)
-![VERCEL](https://img.shields.io/badge/Vercel-Deployed-black?style=flat-square&logo=Vercel)
-![LICENSE](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+![HTML5](https://img.shields.io/badge/HTML-5-red?style=flat-square&logo=HTML5)
+![SCSS](https://img.shields.io/badge/Scss-pink?style=flat-square&logo=Sass)
+![Vite](https://img.shields.io/badge/Vite-build?style=flat-square&logo=Vite&logoColor=FFF&color=646CFF)
+![Vercel](https://img.shields.io/badge/Vercel-Deployed-black?style=flat-square&logo=Vercel)
 
 ## 💡 Стек
 
 - **HTML**
 - **SCSS / CSS**
-- **Vanilla Js**
+- **Vanilla JS**
+- **Vite**
+- **ESLint, Stylelint, Prettier**
 
 ## 📂 Структура проекта
 
-Ниже представлена структура сайта, и все указанные пути в файлах используют её.
+Ниже представлена основная структура проекта.
 
 ```
 todo-vanilla/
 ├── src/
-│   ├── fonts/
-│   ├── styles/
-│   │   ├── blocks/
-│   │   ├── core/
-│   │   ├── style.scss
-│   │   ├── style.css
-│   │   └── style.css.map
-│   ├── scripts/
-│   │   ├── components/
-│   │   ├── constants/
-│   │   ├── utils/
-│   │   └── main.js
-│   └── index.html
+│  ├── assets/
+│  │  ├── fonts/
+│  │  └── styles/
+│  │      ├── blocks/
+│  │      ├── core/
+│  │      └── style.scss
+│  └── scripts/
+│      ├── components/
+│      ├── constants/
+│      ├── utils/
+│      └── main.js
 ├── .gitignore
 ├── LICENSE
-├── package.json
+├── README.md
+├── eslint.config.js
+├── index.html
+├── jsconfig.json
 ├── package-lock.json
-└── README.md
+├── package.json
+├── stylelint.config.js
+└── vite.config.js
 ```
 
 ## ⚙️ Функционал
 
-- 📱 Адаптивный дизайн
-- ➕ Добавление задачи
-- ✅ Отметка о выполнении задачи
-- 🎯 Поддержка Enter-клавиши и автофокуса
-- 🗑️ Удаление одной или всех задач
-- 🔄 Drag-and-drop (перетаскивание задач)
-- 💬 Toast-уведомления
-- 🔢 Счетчик количества задач
-- 🌗 Переключение темы
-- ⚙️ Фильтрация задач
-- 💾 Сохранение данных в localStorage
+- Адаптивный дизайн
+- Добавление задачи
+- Отметка о выполнении задачи
+- Поддержка Enter-клавиши и автофокуса
+- Удаление одной или всех задач
+- Drag-and-drop (перетаскивание задач)
+- Toast-уведомления
+- Счетчик количества задач
+- Переключение темы
+- Фильтрация задач
+- Сохранение данных в localStorage
 
-## 🔑 Как запустить
+## 🔑 Как запустить и начать работать
 
-Сохраните проект с помощью команды `git clone https://github.com/ordetal/todo-vanilla.git` (или любым другим известным
-вам способом) и воспользуйтесь расширением в VS Code **"Live Server"**, либо любым другим локальным сервером.
-
-## 🚀 Как работать
-
-Для того чтобы **scss** скомпилировался в **css**:  
-`npm install`  
-`npm run sass-watch`  
-Либо же расширение в VS Code **"Live Sass Compiler"**, либо же любой другой удобный для вас инструмент сборки.
+Клонируйте проект с помощью команды `git clone https://github.com/ordetal/todo-vanilla.git` (или любым другим известным
+вам способом) и введите следующие команды в терминале:<br>
+`cd todo-vanilla/ # change directory`<br>
+`npm ci # install dependencies`<br>
+`npm run dev # run dev server`
 
 ## 👤 Автор
 
