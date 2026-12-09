@@ -2,7 +2,7 @@
   "compilerOptions": {
     "baseUrl": ".",
     "paths": {
-      "@scripts/*": ["./src/scipts/*"],
+      "@scripts/*": ["./src/scripts/*"],
       "@styles/*": ["./src/assets/styles/*"],
       "@fonts/*": ["./src/assets/fonts/*"]
     }
